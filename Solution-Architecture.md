@@ -1,3 +1,5 @@
-![](Screen Shot 2020-07-22 at 12.56.43 AM)
+![](https://github.com/Jeremy-Tian/Data-Lake/blob/master/DWH%20Arch.png)
 
-![](Screen Shot 2020-07-22 at 1.38.37 AM.png)
+The dimensional model is designed to make it easy for users to work with the data and improve the analytical query performance. 
+
+![](https://github.com/Jeremy-Tian/Data-Lake/blob/master/Solution%20Arch.png)
