@@ -1,7 +1,11 @@
 ![](https://github.com/Jeremy-Tian/Data-Lake/blob/master/DWH%20Arch.png)
 
-DWH is a system that retrieves and consolidates data periodically from data source systems into a dimensional / normalized data store. It is used for BI or analytical activities.   
+A DWH is a system that retrieves and consolidates data periodically from data source systems into a dimensional / normalized data store. It is used for BI or analytical activities.   
 
 The dimensional model is designed to make it easy for users to work with the data and improve the analytical query performance. 
 
 ![](https://github.com/Jeremy-Tian/Data-Lake/blob/master/Solution%20Arch.png)
+
+A Data Mart is an index and extraction system. It is an important subset of a data warehouse. It is subject-oriented, and it is designed to meet the needs of a specific group of users. Data marts are fast and easy to use, as they make use of small amounts of data.
+
+
