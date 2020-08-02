@@ -1,3 +1,4 @@
+
 import boto3
 
 ec2 = boto3.resource('ec2',
@@ -22,3 +23,7 @@ redshift = boto3.client('redshift',
                        aws_access_key_id=KEY,
                        aws_secret_access_key=SECRET
                        )
+
+
+
+
