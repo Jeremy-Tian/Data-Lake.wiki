@@ -14,8 +14,8 @@ DWH_DB_USER= config.get("DWH","DWH_DB_USER")
 DWH_DB_PASSWORD= config.get("DWH","DWH_DB_PASSWORD")
 DWH_PORT = config.get("DWH","DWH_PORT")
 
-# FILL IN THE REDSHIFT ENPOINT HERE
-# e.g. DWH_ENDPOINT="redshift-cluster-1.csmamz5zxmle.us-west-2.redshift.amazonaws.com" 
+## FILL IN THE REDSHIFT ENPOINT HERE
+## e.g. DWH_ENDPOINT="redshift-cluster-1.csmamz5zxmle.us-west-2.redshift.amazonaws.com" 
 DWH_ENDPOINT="redshift-cluster-1.cedx4nuj2pet.us-east-2.redshift.amazonaws.com:5439/dev" 
     
 #FILL IN THE IAM ROLE ARN you got in step 2.2 of the previous exercise
