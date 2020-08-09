@@ -63,3 +63,12 @@ def compareQueryTimes(schema):
         queryTime = time()-t0
         queryTimes.append(queryTime)
     return pd.DataFrame({"query":["oneDim","twoDim", "drill", "oneDimSameDist"], "queryTime_"+schema:queryTimes}).set_index('query')
+
+noDistQueryTimes = compareQueryTimes("nodist")
+distQueryTimes   = compareQueryTimes("dist") 
+
+queryTimeDF =noDistQueryTimes.join(distQueryTimes)
+queryTimeDF.plot.bar()
+plt.show()
+
+![Query Performance](https://github.com/Jeremy-Tian/Data-Lake/blob/master/Query%20Performance.png)
