@@ -77,4 +77,4 @@ improvementDF = queryTimeDF["distImprovement"] =100.0*(queryTimeDF['queryTime_no
 improvementDF.plot.bar(title="% dist Improvement by query")
 plt.show()
 
-![dist improvement by query](https://github.com/Jeremy-Tian/Data-Lake/blob/master/dimension%20fact%20tables.png)
+![dist%20Improvement%20by%20query](https://github.com/Jeremy-Tian/Data-Lake/blob/master/dist%20Improvement%20by%20query.png)
