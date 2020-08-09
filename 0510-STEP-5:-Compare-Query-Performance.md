@@ -72,3 +72,9 @@ queryTimeDF.plot.bar()
 plt.show()
 
 ![Query Performance](https://github.com/Jeremy-Tian/Data-Lake/blob/master/Query%20Performance.png)
+
+improvementDF = queryTimeDF["distImprovement"] =100.0*(queryTimeDF['queryTime_nodist']-queryTimeDF['queryTime_dist'])/queryTimeDF['queryTime_nodist']
+improvementDF.plot.bar(title="% dist Improvement by query")
+plt.show()
+
+![dist improvement by query](https://github.com/Jeremy-Tian/Data-Lake/blob/master/dimension%20fact%20tables.png)
