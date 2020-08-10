@@ -9,3 +9,5 @@ The dimensional model is designed to make it easy for users to work with the dat
 A Data Mart is an index and extraction system. It is an important subset of a data warehouse. It is subject-oriented, and it is designed to meet the needs of a specific group of users. Data marts are fast and easy to use, as they make use of small amounts of data.
 
 
+
+Amazon Redshift is massively parallel Processing(MPP) database parallelize the execution of one query on multiple CPUs/machines. 
