@@ -8,6 +8,11 @@ The dimensional model is designed to make it easy for users to work with the dat
 
 A Data Mart is an index and extraction system. It is an important subset of a data warehouse. It is subject-oriented, and it is designed to meet the needs of a specific group of users. Data marts are fast and easy to use, as they make use of small amounts of data.
 
+![SQL ETL](https://github.com/Jeremy-Tian/Data-Lake/blob/master/SQL%20ETL.png)
 
+![ETL AWS](https://github.com/Jeremy-Tian/Data-Lake/blob/master/ETL%20AWS.png)
 
+Amazon Elastic Compute Cloud has the scheduling capabilities to copy and transfer the data btw database and s3. It issues command pointing RDS to a s3 bucket and transfering the data. Then it sends a command to Redshift. The Redshift can point to S3 bucket and get the data from S3.
+
+Amazon S3 provides object storage through a web service interface. 
 Amazon Redshift is massively parallel Processing(MPP) database parallelize the execution of one query on multiple CPUs/machines. 
