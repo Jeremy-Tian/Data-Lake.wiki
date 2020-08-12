@@ -9,6 +9,7 @@ The dimensional model is designed to make it easy for users to work with the dat
 A Data Mart is an index and extraction system. It is an important subset of a data warehouse. It is subject-oriented, and it is designed to meet the needs of a specific group of users. Data marts are fast and easy to use, as they make use of small amounts of data.
 
 ![SQL ETL](https://github.com/Jeremy-Tian/Data-Lake/blob/master/SQL%20ETL.png)
+SQL to SQL ETL. To copy the results of a query to another table in the same database
 
 ![ETL AWS](https://github.com/Jeremy-Tian/Data-Lake/blob/master/ETL%20AWS.png)
 
