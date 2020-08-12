@@ -18,7 +18,7 @@ Code:
 
 %%time
 qry = """
-    copy sporting_event_ticket from 's3://udacity-labs/tickets/split/part'
+    copy sporting_event_ticket from 's3://tickets/split/part'
     credentials 'aws_iam_role={}'
     gzip delimiter ';' compupdate off region 'us-west-2';
 """.format(DWH_ROLE_ARN)
