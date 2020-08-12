@@ -1,4 +1,4 @@
-Welcome to the Data-Lake wiki!
+Welcome to the Data Warehouse wiki!
 
 ![DWH Arch](https://github.com/Jeremy-Tian/Data-Lake/blob/master/DWH%20Arch.png)
 
