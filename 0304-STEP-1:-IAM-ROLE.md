@@ -1,6 +1,7 @@
 Create an IAM Role that makes Redshift able to access S3 bucket (ReadOnly)
 
 Code:
+
 try:
     print("1.1 Creating a new IAM Role") 
     dwhRole = iam.create_role(
