@@ -3,9 +3,13 @@
 Code:
 
 %load_ext sql
+
 from time import time
+
 import configparser
+
 import matplotlib.pyplot as plt
+
 import pandas as pd
 
 config = configparser.ConfigParser()
