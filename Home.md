@@ -1,4 +1,5 @@
 Welcome to the Data Warehouse wiki!
+
 As a data engineer, I want to implement a data warehouse on AWS including scalable storage, ETL strategies and design and query optimization.
 
 ![](https://github.com/Jeremy-Tian/Data-Lake/blob/master/DWH%20Arch.png)
