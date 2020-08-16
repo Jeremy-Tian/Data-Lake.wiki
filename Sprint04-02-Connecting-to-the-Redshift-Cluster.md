@@ -12,7 +12,7 @@ s3 = boto3.resource('s3',
                        aws_secret_access_key=SECRET
                      )
 
-sampleDbBucket =  s3.Bucket("udacity-labs")
+sampleDbBucket =  s3.Bucket("nyulabs")
 
 for obj in sampleDbBucket.objects.filter(Prefix="tickets"):
     print(obj)
