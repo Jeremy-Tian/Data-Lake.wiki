@@ -15,7 +15,7 @@ CREATE TABLE "sporting_event_ticket_full" (
 %%time
 
 qry = """
-    copy sporting_event_ticket_full from 's3://tickets/full/full.csv.gz' 
+    copy sporting_event_ticket_full from 's3://nyulabs/tickets/full/full.csv.gz' 
     credentials 'aws_iam_role={}' 
     gzip delimiter ';' compupdate off region 'us-west-2';
 """.format(DWH_ROLE_ARN)
